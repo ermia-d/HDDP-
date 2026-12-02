@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>HDDP — Health-Data-Design Playground</title>
+    <meta name="description" content="HDDP is a hands-on platform empowering designers to turn real health signals — heart rate, EEG, sleep, HRV — into meaningful everyday interventions. Built by HvA Digital Life Research Group for Creative Innovation 2026." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="HDDP — Health-Data-Design Playground" />
+    <meta property="og:description" content="A hands-on platform empowering designers to turn real health signals into meaningful everyday interventions. No deep technical background needed." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/opengraph.jpg" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  </head>
+  <!--
+    The inline background matches the app's --background token (hsl 35 25% 92%).
+    This prevents the white flash while React is hydrating — critical in the
+    Replit workspace preview pane where the proxy forces an iframe re-navigation
+    every ~12 s.  The SW registered below then makes the re-navigation
+    invisible by serving this shell from cache in < 5 ms.
+  -->
+  <style>html,body{background:#ede8e0;margin:0}</style>
+  <body style="background:#ede8e0">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

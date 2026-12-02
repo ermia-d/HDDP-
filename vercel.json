@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/((?!assets|public|favicon\\.svg|logo\\.svg|opengraph\\.jpg|robots\\.txt|data/).*)", "destination": "/index.html" }
+  ]
+}
