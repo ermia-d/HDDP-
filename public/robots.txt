@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hddp.replit.app/sitemap.xml
